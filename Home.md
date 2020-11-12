@@ -1,1 +1,1 @@
-If I don't know words, I want to know wards,  are write on here.
+If I don't know words, I want to know words,  are write on here.
